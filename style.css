@@ -1,0 +1,55 @@
+* {
+    margin: 20px;
+}
+
+body {
+    font-family: "Georgia", serif;
+    background-color: #dad7cd;
+}
+
+.card {
+    background-color: #a3b18a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 400px;
+    height: 200px;
+    
+    border-radius: 5px;
+    border-bottom: 6px solid #588157;
+    
+    /*centering*/
+    margin: 0 auto;
+    
+    text-align: center;
+    
+    /*animation*/
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card:active {
+    transform: scale(0.97);
+}
+
+img {
+    width: 100px;
+    height: auto;
+}
+
+.content {
+    margin: 20px 0;
+}
+
+#name {
+    font-weight: bold;
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+
+
